@@ -1,5 +1,7 @@
 # Fillfolio MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fillfolio-portfolio-mcp-d32c6859/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fillfolio-portfolio-mcp-d32c6859)
+
 Read your [Fillfolio](https://fillfolio.com) portfolios, holdings, cash, liabilities, investment activity, bank spending and budgets from an AI client through [Model Context Protocol](https://modelcontextprotocol.io).
 
 This MIT repository contains the public tool contract, connection examples and request-bounding helper for Fillfolio's hosted service. Fillfolio operates the server at `https://fillfolio.com/api/mcp`; this repository does not contain its private application or a self-hostable server. The legacy endpoint requires an eligible paid Fillfolio plan. The Gemini profile described below supports Free and paid accounts through the separate plan-aware endpoint. The companion [15-workflow skill library](https://github.com/fillfolio/portfolio-mcp-skills) is free under MIT.
